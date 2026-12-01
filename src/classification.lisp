@@ -194,7 +194,7 @@
   that approximates (Q below) the true one.
 
   Cross-entropy of the true and approximating distributions is defined
-  as:
+  as
 
       cross-entropy(p,q) = - sum_i p(i) * log(q(i))
 
